@@ -1,0 +1,14 @@
+/* ma premiere feuille de style */
+h1 {
+    color: blue;
+    background-color: red;
+}
+
+body ul li {
+    display: inline;
+}
+body ul li  {
+    color: rebeccapurple ;
+    text-decoration: none;
+    display: inlipine;
+}
